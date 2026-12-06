@@ -1,1 +1,4 @@
 Hello World!
+## Встановлення та збірка
+git clone https://github.com/mafeng11082007-sketch/Hello-World.git
+g++ main.cpp -o main
