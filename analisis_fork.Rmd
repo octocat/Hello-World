@@ -1,0 +1,34 @@
+---
+title: "analisis_fork"
+author: "Claudia Frías Cabello"
+date: "2026-12-08"
+output: 
+  github_document:
+    html_preview: FALSE
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE, include = TRUE)
+```
+
+Contribución reproducible sobre repositorio forkeado.
+```{r librerias, include=FALSE}
+
+library(dplyr)
+library(ggplot2)
+
+```
+
+```{r resumen}
+
+summary(diamonds)
+
+```
+```{r grafico}
+diamonds |> 
+  ggplot(aes(x = cut, y = price, fill = cut))+
+  geom_bar(stat = "identity")+
+  labs(title = "Precio según corte", x = "", y = "US dollars")
+
+```
+
