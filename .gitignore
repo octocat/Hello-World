@@ -2,7 +2,7 @@
 secret.txt
 
 # Ignore all log files
-*.log
+!*.log
 
 # Ignore all temporary files
 *.tmp
