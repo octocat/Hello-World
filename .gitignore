@@ -1,0 +1,8 @@
+# Ignore specific files
+secret.txt
+
+# Ignore all log files
+!*.log
+
+# Ignore all temporary files
+*.tmp
