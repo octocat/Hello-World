@@ -1,0 +1,14 @@
+You are autonomously fixing GitHub issue #11893 in this git worktree. Work ONLY inside this directory.
+Rules:
+- Edit code only as needed to resolve the issue. Do NOT commit, do NOT push, do NOT run `gh` or interact with GitHub.
+- Do NOT modify files outside this worktree, and do NOT touch .git/ or .gh-autopilot/.
+- Run the verify commands yourself before finishing; your changes must pass them.
+- Leave all changes UNCOMMITTED in the worktree.
+- End your reply with a summary of at most 10 lines (what you changed and why).
+
+Repo: octocat/Hello-World
+
+Issue URL: https://github.com/octocat/Hello-World/issues/11893
+
+<issue>caretaker probe
+</issue>
